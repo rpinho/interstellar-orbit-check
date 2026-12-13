@@ -1,0 +1,12 @@
+Copyright (c) 2026 Ricardo Pinho
+
+The original code, text, figures and derived tables in this repository are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Third-party data and software are not covered by this licence and keep their own terms:
+- Astrometry in data_raw/*.xml: IAU Minor Planet Center (MPC), retrieved 2026-12-12 from the public get-obs API; included
+  unchanged so the frozen analysis can be reproduced. Credit the MPC and the original observers when reusing them.
+- data_raw/sbdb/*.json: JPL Small-Body Database API responses (NASA/JPL Solar System Dynamics).
+- data_raw/ObsCodes.json: MPC observatory codes.
+- JPL DE440 and sb441-n16 ephemerides: downloaded by run_all.sh, not redistributed.
+- grss (GPL-3.0, R. Makadia): used as an installed library for observation debiasing and weighting; not redistributed.

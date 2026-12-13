@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below, and credit the IAU Minor Planet Center and JPL Solar System Dynamics for the data."
+title: "Do 3I/ATLAS and 1I/ʻOumuamua need non-gravitational forces? A pre-registered orbit check with control objects, and the 'artificial object' claims in numbers"
+abstract: >-
+  Independent orbit fits of 3I/ATLAS and 1I/ʻOumuamua from public MPC astrometry with our own code (ASSIST/REBOUND,
+  grss observation weights), run through the same pipeline as four control objects (2I/Borisov, C/2023 A3, 2024 YR4,
+  Apophis). The method gate failed: the bright comet C/2023 A3 did not pass the frozen detection rule. 3I's
+  non-gravitational acceleration is strongly indicated (residual RMS 1.29 to 0.77 arcsec; A1 4.37e-8 au/d2, varying
+  3.1-4.4e-8 with weighting); whether the frozen rule calls it detected depends on an unspecified bin-counting
+  convention. Its size is consistent with the rocket effect of the measured outgassing in a weak envelope test.
+  Each published "artificial object" claim is checked with numbers; none tests technology. Produced by AI agents
+  under the author's direction and checked by a blind clean-room AI referee (two rounds). Not peer-reviewed.
+type: software
+repository-code: "https://github.com/rpinho/interstellar-orbit-check"
+date-released: "2026-12-12"
+version: "1.0.0"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: CC-BY-4.0
+keywords:
+  - 3I/ATLAS
+  - 1I/ʻOumuamua
+  - interstellar objects
+  - non-gravitational acceleration
+  - orbit determination
+  - comets
+  - pre-registration

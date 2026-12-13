@@ -1,0 +1,50 @@
+{
+ "3I": {
+  "desig": "3I",
+  "file": "3I.xml",
+  "sha256": "93edc3c26aaa23eace38ea53854454f1b6a01f26a216793ecd6c2ccb34cf8d1c",
+  "bytes": 4862194,
+  "n_optical": 8454,
+  "fetched_utc": "2026-12-13T00:59:58+00:00"
+ },
+ "1I": {
+  "desig": "1I",
+  "file": "1I.xml",
+  "sha256": "091fbb0992dd46436e31c3bea03383f38da6398ef0172f5d266552f52e744903",
+  "bytes": 115495,
+  "n_optical": 222,
+  "fetched_utc": "2026-12-13T00:59:58+00:00"
+ },
+ "2I": {
+  "desig": "2I",
+  "file": "2I.xml",
+  "sha256": "8a9d58a9bd1a1d3015b12b2ed9dc46c11e79abeb7bcbe87251615f6e764ea1e6",
+  "bytes": 1770973,
+  "n_optical": 3350,
+  "fetched_utc": "2026-12-13T01:00:01+00:00"
+ },
+ "C2023A3": {
+  "desig": "C/2023 A3",
+  "file": "C2023A3.xml",
+  "sha256": "e39c3fced95d4aa179e1b92b89e3d9bc765c0406c5aafd580e5521914cfa8af3",
+  "bytes": 5446545,
+  "n_optical": 9536,
+  "fetched_utc": "2026-12-13T01:00:11+00:00"
+ },
+ "2024YR4": {
+  "desig": "2024 YR4",
+  "file": "2024YR4.xml",
+  "sha256": "933b28891f6b472c9abe5ef91818f90553183a80d08d15b329b1ddc977808b8a",
+  "bytes": 319742,
+  "n_optical": 512,
+  "fetched_utc": "2026-12-13T01:00:13+00:00"
+ },
+ "99942": {
+  "desig": "99942",
+  "file": "99942.xml",
+  "sha256": "98c7bde119c55a7cebd4044fce459e2927b08fe2d578b8678c3ec6a454821e15",
+  "bytes": 5075787,
+  "n_optical": 9520,
+  "fetched_utc": "2026-12-13T01:00:18+00:00"
+ }
+}

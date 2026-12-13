@@ -1,0 +1,67 @@
+{
+ "L5": {
+  "delta_deg_observed": 4.759687842880794,
+  "i_deg_observed": 175.2403121571192,
+  "isotropic": {
+   "P_within_delta_either_sense": 0.0034505,
+   "P_retrograde_within_delta": 0.001733,
+   "n": 2000000
+  },
+  "kinematic": {
+   "P_within_delta_either_sense": 0.00385,
+   "P_retrograde_within_delta": 0.001915,
+   "n": 2000000
+  },
+  "isotropic_analytic_either_sense": 0.003448513353439542
+ },
+ "L6": {
+  "observed_min_dist_au_sun_only": {
+   "venus": 0.645840733563113,
+   "mars": 0.1884713950861799,
+   "jupiter": 0.3584812786603314
+  },
+  "v_inf_kms": 57.98117008472564,
+  "q_au": 1.351998619400212,
+  "e": 6.123467394525528,
+  "isotropic": {
+   "n": 200000,
+   "P_all_three": 0.0,
+   "P_each": {
+    "venus": 0.010175,
+    "mars": 0.01966,
+    "jupiter": 0.002415
+   },
+   "hits_all_three": 0,
+   "conditioned_near_ecliptic": {
+    "n": 40032,
+    "P_all_three": 0.0005495603517186251,
+    "hits": 22,
+    "P_each": {
+     "venus": 0.07411570743405275,
+     "mars": 0.1767585931254996,
+     "jupiter": 0.03597122302158273
+    }
+   }
+  },
+  "kinematic": {
+   "n": 200000,
+   "P_all_three": 0.0,
+   "P_each": {
+    "venus": 0.00994,
+    "mars": 0.01763,
+    "jupiter": 0.003815
+   },
+   "hits_all_three": 0,
+   "conditioned_near_ecliptic": {
+    "n": 40270,
+    "P_all_three": 0.000645641917059846,
+    "hits": 26,
+    "P_each": {
+     "venus": 0.06878569654829898,
+     "mars": 0.155475540104296,
+     "jupiter": 0.04857213806804073
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+ad79a41 2026-12-12 21:17:05 -0500 B: round-2 non-fatal fixes, referee reports, CITATION
+ad5ddd5 2026-12-12 21:07:56 -0500 B: round-1 revisions (both bin conventions, weight sensitivity, physics and MC wording, launcher fix, diagnostics)
+b56c9b6 2026-12-12 20:21:29 -0500 B: repo-relative paths
+86938ce 2026-12-12 20:20:47 -0500 B: README, LICENSE, summary
+56d9fe5 2026-12-12 20:19:56 -0500 B: sensitivities, rocket, Monte Carlo, report draft; A: published spectra, retrieval and injection drivers
+8565d30 2026-12-12 20:10:47 -0500 B primary fits and controls; A light-curve code, A1 amendment
+117a2b9 2026-12-12 20:03:08 -0500 B: A1 amendment (space-based obs with ADES positions); fitter, validation vs Horizons
+bf6a130 2026-12-12 19:59:28 -0500 FREEZE both checks before any data; prior art

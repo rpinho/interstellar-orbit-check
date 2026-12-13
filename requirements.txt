@@ -1,0 +1,10 @@
+numpy==2.2.6
+scipy==1.17.1
+pandas==2.3.3
+astropy==7.2.4
+astroquery==0.4.12
+healpy==1.20.1
+requests
+rebound==4.6.0
+assist==1.2.3
+grss==4.6.0  # only its pure-Python observation helpers are used (src/grss_obs.py)
