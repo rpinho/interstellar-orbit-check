@@ -11,6 +11,7 @@ abstract: >-
   Each published "artificial object" claim is checked with numbers; none tests technology. Produced by AI agents
   under the author's direction and checked by a blind clean-room AI referee (two rounds). Not peer-reviewed.
 type: software
+doi: "10.5281/zenodo.25140777"
 repository-code: "https://github.com/rpinho/interstellar-orbit-check"
 date-released: "2026-12-12"
 version: "1.0.0"
@@ -27,3 +28,10 @@ keywords:
   - orbit determination
   - comets
   - pre-registration
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25140778"
+    description: "v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25140777"
+    description: "All versions (concept DOI)"

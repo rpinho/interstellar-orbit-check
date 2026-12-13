@@ -1,5 +1,7 @@
 # 3I/ATLAS and ʻOumuamua: does the non-gravitational push look like outgassing or technology? A pre-registered orbit check
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25140778.svg)](https://doi.org/10.5281/zenodo.25140778)
+
 The question: from public MPC astrometry, fitted with our own code, do the interstellar objects 3I/ATLAS and
 1I/ʻOumuamua need a non-gravitational (NG) force? Is 3I's push the size that its measured outgassing would give?
 And what do the numbers say about the claims that 3I may be an artificial object?
