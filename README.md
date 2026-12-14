@@ -1,6 +1,25 @@
 # 3I/ATLAS and ʻOumuamua: does the non-gravitational push look like outgassing or technology? A pre-registered orbit check
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25140778.svg)](https://doi.org/10.5281/zenodo.25140778)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25140777.svg)](https://doi.org/10.5281/zenodo.25140777)
+
+## Correction (v1.1, 14 December 2026)
+
+A prior-art re-review found that this release did not credit earlier work for one of its numbers, and that its
+`PRIOR_ART.md` had two citation errors:
+- **Ecliptic alignment.** Doubling Loeb's 0.2% by counting either sense of the orbit (about 0.4% at 5°, 0.35% at
+  3I's 4.76°) is not our finding. Adam Hibberd, first author of the 0.2% paper (arXiv:2507.12213), had already
+  written that the figure should be multiplied by 2 ("3I/ATLAS in Plane Language", i4is, 26 November 2025,
+  https://i4is.org/3i-atlas-in-plane-language/). Earlier, S. Novella remarked that Loeb's figure includes the
+  retrograde direction and gave a different, band-based 2.7% (NeuroLogica, 22 July 2025). What is new
+  here is only the 0.39% version with modelled stellar motions, and the conditional planet-approach Monte Carlo.
+- **Nickel without iron.** `PRIOR_ART.md` credited Manfroid et al. 2021 (Nature 593, 372) with Ni I without Fe I in
+  Solar System comets. That paper found Fe I and Ni I together. Nickel without detected iron was the interstellar
+  comet 2I/Borisov, in Guzik & Drahus 2021 (Nature 593, 375).
+- **"Levine & Jackson 2021"** does not exist. The intended paper is Levine & Laughlin 2021 (ApJ 912, 3,
+  arXiv:2103.05449), a study of whether solid-hydrogen bodies can form in molecular cloud cores.
+
+No fit, number or verdict changed. This version: 10.5281/zenodo.25210748 (v1.1.0); v1.0.0 was 10.5281/zenodo.25140778. The DOI badge now points to
+the all-versions DOI (10.5281/zenodo.25140777).
 
 The question: from public MPC astrometry, fitted with our own code, do the interstellar objects 3I/ATLAS and
 1I/ʻOumuamua need a non-gravitational (NG) force? Is 3I's push the size that its measured outgassing would give?
@@ -33,7 +52,8 @@ NG is overwhelmingly needed, but no model in our set removes its biased residual
   - "Mass loss ≥13%": we couldn't read the original, so we can't test it properly. A few percent of the nucleus
     mass is enough to give the measured push (2% at central values).
   - "Ecliptic alignment, p ≈ 0.2%": reproduced for the retrograde sense only. Counting either sense, it is 0.35%,
-    about 1 in 290 (0.39% with modelled stellar motions).
+    about 1 in 290, as Hibberd had already said (Nov 2025); 0.39% with modelled stellar
+    motions.
   - "Venus, Mars and Jupiter approaches, p ≈ 0.005%": that number multiplies longitude tolerances; we tested
     closest-approach distances instead, a different statistic. Given an orbit that close to the ecliptic, all three
     approaches happen in 0.055% of our trials (0.034–0.083%), 7–15 times likelier per planet than for a random orbit.

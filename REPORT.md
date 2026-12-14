@@ -1,7 +1,8 @@
 # Do 3I/ATLAS and 1I/ʻOumuamua need non-gravitational forces, and does that point to outgassing or to technology?
 
 An independent, pre-registered orbit check from public MPC astrometry. Lane `bio_iso_checks_1213`, Check B.
-Written 2026-12-12, revised after blind referee round 1 (`referee/`).
+Written 2026-12-12, revised after blind referee round 1 (`referee/`). v1.1 (2026-12-14): prior-art credit in §5.5,
+see the correction note in `README.md`.
 
 Protocol: `FREEZE.md` (git `bf6a130`, 19:59:28 EST), committed 30 s before the first logged astrometry download
 (`data_raw/fetch_log.json`, 00:59:58 UTC on 2026-12-13). It was not written blind to the data. The prior-art step
@@ -220,7 +221,11 @@ directions each (`results/loeb_mc.json`):
 | Isotropic | 0.17% | 0.35% (analytic 1 − cos 4.76° = 0.345%), about 1 in 290 |
 | Modelled thin-disk kinematic population (flux-weighted, focused within 5 au) | 0.19% | 0.39%, about 1 in 260 |
 
-Loeb's 0.2% is the retrograde-only isotropic number, and we reproduce it. Counting both senses gives 0.35%. The
+Loeb's 0.2% is the retrograde-only isotropic number, and we reproduce it. Counting both senses gives 0.35%. That
+doubling is not new: Adam Hibberd, first author of the 0.2% paper, wrote that it should be multiplied by 2 (i4is,
+26 November 2025); S. Novella had remarked in July 2025 that Loeb's figure includes the retrograde direction, and gave a different,
+band-based 2.7% (correction
+v1.1; earlier versions presented the doubling without credit). The
 modelled stellar velocity distribution raises it by about 12%. This is a feature picked after the orbit was known,
 one of at least eight in the claim list summarised in `PRIOR_ART.md` (alignment, planet approaches, size,
 outgassing, NG acceleration, Ni without Fe, anti-tail, colour). Listing them does not make a trials correction, and

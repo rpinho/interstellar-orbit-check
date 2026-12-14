@@ -13,8 +13,8 @@ abstract: >-
 type: software
 doi: "10.5281/zenodo.25140777"
 repository-code: "https://github.com/rpinho/interstellar-orbit-check"
-date-released: "2026-12-12"
-version: "1.0.0"
+date-released: "2026-12-14"
+version: "1.1.0"
 authors:
   - family-names: Pinho
     given-names: Ricardo
@@ -29,6 +29,9 @@ keywords:
   - comets
   - pre-registration
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25210748"
+    description: "v1.1.0 (prior-art corrections)"
   - type: doi
     value: "10.5281/zenodo.25140778"
     description: "v1.0.0"
